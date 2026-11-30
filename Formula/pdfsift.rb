@@ -1,25 +1,25 @@
 class Pdfsift < Formula
   desc "PDF to structured Markdown for LLM agents. Heuristics only: no AI model, no network."
   homepage "https://github.com/vitorsilverio/pdfsift"
-  version "0.1.1"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.1.1/pdfsift-aarch64-apple-darwin.tar.xz"
-      sha256 "d7faca7f2c78f6c1ca662b6b6a2bb6f6bfbab93061205c6e9809f0a64c730cb8"
+      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.2.0/pdfsift-aarch64-apple-darwin.tar.xz"
+      sha256 "1251800e6006eff233a3c3b3189df76111840342ffdaa058d6c24b7a2ec20ed3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.1.1/pdfsift-x86_64-apple-darwin.tar.xz"
-      sha256 "598bd22b2870c9a92da2b094cb919f5a61092ca21aaed7c2492e3737fc816fec"
+      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.2.0/pdfsift-x86_64-apple-darwin.tar.xz"
+      sha256 "73da2bad1e8a0ff137f111a48ee5e28585b3b837087df2993dd6e071a402156f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.1.1/pdfsift-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6cf79de4321cb5ecad116e098b6250275b6b75621d7d6c054523be64a2cad528"
+      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.2.0/pdfsift-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bfe417725c02d49d1027f46cce8b66a833306192d8bcd73ba0d15d6779046838"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.1.1/pdfsift-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6eae1cb854d9c5bed3c7c82f562128ad4452ac93a47d9761064437d35b13b1ba"
+      url "https://github.com/vitorsilverio/pdfsift/releases/download/v0.2.0/pdfsift-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5aaa508b6251f210ff44d21706ede4824434ef956bf2f31f0b00e362d188371f"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
